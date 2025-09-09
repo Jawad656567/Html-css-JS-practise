@@ -1,0 +1,16 @@
+*{
+    margin: 4px;
+    padding: 5px;
+    
+}
+.main{
+    background-color: aquamarine;
+    text-align: center;
+}
+fieldset{
+    background-color: rgb(230, 233, 235);
+}
+input[type="sumbit"]{
+    color: aquamarine;
+    background-color: aqua;
+}

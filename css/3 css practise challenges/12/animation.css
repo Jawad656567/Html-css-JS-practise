@@ -1,0 +1,59 @@
+@keyframes bounce {
+    0%{
+    }
+    10%{
+        border-left-color:rgb(10, 157, 255);   
+/* background-color: beige; */
+
+    }
+    20%{
+        border-left-color:rgb(225, 246, 0);
+/* background-color: blue; */
+    }
+    30%{
+        border-right-color: red;
+/* background-color: burlywood; */
+    }
+    40%{
+        border-right-color: rgb(33, 46, 34);
+/* background-color: cadetblue; */
+    }
+    50%{
+        border-right-color: rgba(161, 163, 35, 0.366);
+/* background-color: darkgray; */
+    }
+    60%{
+        border-right-color: rgb(12, 88, 67);
+/* background-color: darkorange; */
+    }
+    70%{
+        border-top-color: blue;
+/* background-color: darkorchid; */
+    }
+    80%{
+        border-top-color: rgb(44, 98, 13);
+/* background-color: deeppink; */
+    }
+    90%{
+        border-bottom-color: rgb(235, 12, 68);
+/* background-color: darkturquoise; */
+    }
+    100%{
+      /* background-color: darksalmon; */
+      border-bottom-color: rgb(239, 9, 243);
+    }
+    
+}
+
+.head{
+    color: aquamarine;
+    background-color: black;
+border: 10px solid;
+height: 100px;
+width:150px;
+text-align: center;
+margin-top: 200px;
+margin-left: 420px;
+animation: bounce 1s ease-in-out infinite ;
+
+}

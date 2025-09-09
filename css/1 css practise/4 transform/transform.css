@@ -1,0 +1,10 @@
+.class1{
+background-color: aqua;
+height: 50px;
+width: 100px;
+border: 2px solid red;
+
+}
+.class{
+    transform:rotate(180deg) ;
+}

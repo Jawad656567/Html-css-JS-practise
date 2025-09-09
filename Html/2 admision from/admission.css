@@ -1,0 +1,30 @@
+h1,h5,h4,h2{
+    color: white;
+  
+    text-align: center;
+}
+h3{
+    text-align: center;
+    font-weight: 100;
+}
+main{
+
+background-color: rgb(59, 40, 15);
+    background-image: url("img.jpg");
+    background-repeat: no-repeat;
+    background-size: 150px;
+    background-position: 10px;
+   
+    
+}
+
+img[src = "imgg.png"]{
+  padding-left: 180px;
+
+}
+.aa{
+    background-image: url("df.jpg");
+    background-position: center;
+    background-size: cover;
+
+}

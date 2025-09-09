@@ -1,0 +1,4 @@
+.class [type="radio"]:checked + label{
+
+color: #a82c2c;
+}

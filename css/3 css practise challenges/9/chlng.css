@@ -1,0 +1,33 @@
+.con{
+    display:flex;
+    /* height: 100vh; */
+
+}
+.nav{
+
+background-color: antiquewhite;
+    border: 2px solid black;
+    width: 100px;
+    height: 612px;
+}
+.conn{
+
+    border: 2px solid rgb(20, 20, 19);
+    min-width: 900px;
+}
+.head{
+    background-color: antiquewhite;
+    border: 2px solid;
+    height: 150px;
+}
+
+.arc{
+    background-color: antiquewhite;
+    border: 2px solid;
+    height: 400px;
+}
+.foot{
+    background-color: antiquewhite;
+    border: 2px solid;
+    height: 50px;
+}

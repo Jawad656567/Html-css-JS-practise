@@ -1,0 +1,17 @@
+body{
+
+    text-align: center;
+    color: red;
+    line-height: 30px;
+    font-family: 'Georgia';
+
+}
+
+h1,h3,h4{
+    color: black;
+}
+a{
+    color: rgb(57, 214, 36);
+    text-decoration: none;
+    
+}

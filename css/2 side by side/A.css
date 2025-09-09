@@ -1,0 +1,26 @@
+nav{
+    background-color: aquamarine;
+    overflow: auto;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    float: left;
+   padding: 10px;
+   
+}
+a:hover{
+    color: rgb(176, 190, 17);
+    font-size: large;
+}
+.uu{
+   position: relative;
+   animation: drop 2s ease-in-out forwards;
+
+}
+@keyframes drop{
+    0%{
+        transform: translateY(-100px);
+    }
+}

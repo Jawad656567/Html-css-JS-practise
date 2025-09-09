@@ -1,0 +1,48 @@
+.container{
+background-color: rgb(216, 170, 110);
+height: 200px;
+width: 200px;
+border-radius: 50%;
+display:flex;
+}
+
+.class1{
+  background-color: black;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;  
+}
+.class2{
+    background-color: black;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%; 
+
+}
+
+.classa{
+    position:relative ;
+    top: 45px;
+    left: 35px;
+}
+
+.classb{
+    position:relative ;
+    top: 45px;
+    left: 90px;
+}
+
+.class3{
+    background-color: black;
+    height: 30px;
+    width: 100px;
+    border-radius: 50%;
+
+}
+
+.classc{
+    position:relative ;
+    top: 120px;
+    right:10px ;
+
+}

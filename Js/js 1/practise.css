@@ -1,0 +1,14 @@
+.box{
+    border: 2px solid black;
+    height: 100%;
+    width: 200px;
+text-align: center;
+margin: auto;
+background-color: antiquewhite;
+
+
+}
+
+.color{
+    color:antiquewhite; 
+}

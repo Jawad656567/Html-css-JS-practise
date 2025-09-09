@@ -1,0 +1,174 @@
+
+body{
+margin: 0%;
+}
+
+.css{
+
+margin: auto;
+text-align: center;
+border: 2px solid black;
+border-radius: 10px;
+height: 120px;
+width: 200px;
+background-color: antiquewhite;
+margin-top: 10px;
+}
+.button{
+    border-radius: 20px;
+    background-color:antiquewhite;
+    color: black;
+}
+.button:hover{
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+
+
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Ensures vertical centering */
+    background-color: black;
+    height: 40px;
+    border-bottom: 2px solid white;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.navbar li {
+    margin: 0 15px;
+    position: relative;
+    display: flex;
+    align-items: center; /* Ensures vertical centering for items */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: flex;
+    align-items: center; /* Ensures vertical centering for text */
+    justify-content: center; /* Ensures horizontal centering for text */
+}
+
+.navbar a:hover {
+    color: antiquewhite;
+    transform: scale(1.1);
+}
+
+.navbar li::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: antiquewhite;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+.navbar li:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar label {
+    display: flex;
+    align-items: center;
+    margin-left: auto; /* Aligns the label to the right */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar label input[type="text"] {
+    margin-left: 10px;
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar label input[type="text"]:focus {
+    border-color: antiquewhite;
+    background-color: antiquewhite;
+    color: black;
+    outline: none;
+}
+
+.navbar label button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar label button:hover {
+    background-color: antiquewhite;
+    color: black;
+}
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.thumbnail {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.thumbnail:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.large-image {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#displayedImage {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 10px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.thumbnail.active {
+    transform: scale(1.2);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}

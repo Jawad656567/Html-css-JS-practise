@@ -1,0 +1,31 @@
+.con{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 20px;
+    /* border: 2px solid black; */
+}
+
+.pic1{
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    height: 350px;
+    width: 120px;
+}
+
+.pic2{
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    height: 350px;
+    width: 120px;
+}
+
+.pic3{
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    height: 350px;
+    width: 120px;
+}

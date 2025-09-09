@@ -1,0 +1,64 @@
+.classss{
+    gap: 10px;
+    display: flex;
+}
+
+
+
+#box{
+    height: 100px;
+    float: left;
+    margin: 5px;
+    border: 3px solid black;
+    
+}
+.st{
+   
+    background-color: aqua;
+    border: 5px solid black;
+height: 180px;
+}
+#box1{
+    height: 100px;
+    float: right;
+    margin: 5px;
+    border: 3px solid black;
+    
+}
+.nd{
+   
+    background-color: aqua;
+    border: 5px solid black;
+height: 180px;
+}
+
+
+#box2{
+    height: 100px;
+    float: left;
+    margin: 5px;
+    border: 3px solid black;
+
+    
+}
+.rd{
+   
+    background-color: aqua;
+    border: 5px solid black;
+height: 180px;
+}
+
+#box3{
+    height: 100px;
+    float: right;
+    margin: 5px;
+    border: 3px solid black;
+    
+}
+.th{
+   
+    background-color: aqua;
+    border: 5px solid black;
+height: 180px;
+}
+

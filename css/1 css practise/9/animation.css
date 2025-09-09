@@ -1,0 +1,23 @@
+.class{
+height: 200px;
+width: 200px;
+background-color: aquamarine;
+border: 2px solid black;
+animation: jawad 0.2s  0s infinite ;
+}
+
+@keyframes jawad {
+    
+0%{
+color: blue
+}
+
+50%{
+    color: azure;
+}
+
+100%{
+    color: blanchedalmond;
+}
+
+}

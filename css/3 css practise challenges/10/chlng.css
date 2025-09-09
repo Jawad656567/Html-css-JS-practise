@@ -1,0 +1,62 @@
+.container{
+display: grid;
+grid-template-columns: 200px ;
+display: flex;
+grid-gap: 20px;
+}
+.dabba1{
+    border: 2px solid;
+    height: 620px;
+    min-width: 70px;
+    background-color: aquamarine;
+}
+.con2{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-gap :20px; ;
+    
+}
+.dabba2{
+    border: 2px solid;
+    min-width: 130px;
+    background-color: aquamarine;
+}
+.dabba3{
+    border: 2px solid;
+    background-color: aquamarine;
+    min-width: 50px;
+}
+.con3{
+    display: grid;
+    grid-template-rows:  1fr 1fr 1fr;
+    grid-gap :20px;
+    
+}
+.dabba{
+
+    border: 2px solid;
+    min-width: 170px;
+    background-color: aquamarine;
+}
+
+.con4{
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-gap :20px; ;
+}
+.dabba{
+    border: 2px solid;
+    min-width: 170px;
+    background-color: aquamarine;
+}
+
+.con5{
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    grid-gap :20px; ;
+}
+.con6{
+    display: grid;
+    grid-template-rows: repeat(12, 1fr);
+    grid-gap :20px; ;
+}

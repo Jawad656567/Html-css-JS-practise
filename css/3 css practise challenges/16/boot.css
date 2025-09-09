@@ -1,0 +1,10 @@
+.g-col-6{
+    border: 2px solid;
+    height: 30px;
+   width: 60px;
+   margin: 20px;
+   
+}
+.con{
+    display: flex;
+}

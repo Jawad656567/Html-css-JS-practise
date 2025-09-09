@@ -1,0 +1,45 @@
+.container{
+    display: grid;
+    grid-template-columns:200px;
+    display: flex;
+    grid-gap: 10px;
+    
+}
+.nav{
+    border: 2px solid;
+    min-height: 620px;
+    min-width: 120px;
+    background-color: rgb(192, 255, 1);
+}
+.mid{
+    display: grid;
+    grid-template-columns: 870px;
+    grid-gap: 10px;
+}
+.head{
+    border: 2px solid;
+    background-color: rgb(192, 255, 1);
+}
+
+.mid2{
+    display: grid;
+    grid-template-columns: 680px 180px;
+    grid-gap: 10px;
+    
+}
+.arc{
+    border: 2px solid;
+    min-height: 330px;
+    background-color: rgb(192, 255, 1);
+}
+.add{
+    border: 2px solid;
+    background-color: rgb(192, 255, 1);
+}
+
+.footer{
+    background-color: rgb(192, 255, 1);
+    border: 2px solid;
+    display: grid;
+    grid-template-columns: 200px;
+}

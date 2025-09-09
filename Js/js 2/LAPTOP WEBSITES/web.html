@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran TechZone</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+  <div class="logo">Imran <span>TechZone</span></div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Accessories</a></li>
+    <li><a href="#">Laptops</a></li>
+    <li><a href="#">Chargers</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li> <!-- ✅ New Contact link -->
+  </ul>
+
+  <form class="search-bar" action="search.php" method="GET">
+    <input type="text" name="query" placeholder="Search here..." required>
+    <button type="submit">🔍</button>
+  </form>
+</nav>
+
+<!-- ............................................................................ -->
+ 
+<!-- Sliders -->
+ <div class="slider-container">
+  <div class="slides fade">
+    <img src="images/laptop.png" alt="Laptop" />
+    <div class="caption">Latest Laptops Collection</div>
+  </div>
+  <div class="slides fade">
+    <img src="images/accessories.jpg" alt="Accessories" />
+    <div class="caption">Best Laptop Accessories</div>
+  </div>
+  <div class="slides fade">
+    <img src="images/charger.jpg" alt="Chargers" />
+    <div class="caption">Fast & Original Chargers</div>
+  </div>
+
+  <!-- Arrows -->
+  <a class="prev" onclick="changeSlide(-1)">❮</a>
+  <a class="next" onclick="changeSlide(1)">❯</a>
+</div>
+
+
+
+
+<script src="web.js"></script>
+</body>
+</html>

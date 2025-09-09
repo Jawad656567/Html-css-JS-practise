@@ -1,0 +1,62 @@
+@keyframes bounce {
+    0%{
+transform: translateY(0);
+/* transform: skewY(20deg); */
+
+/* transform: skewX(20deg); */
+    }
+    10%{
+        box-shadow: 0 0 100px rgb(0, 0, 0);
+    }
+    20%{
+        transform: ;
+       
+       
+    }
+    30%{
+        
+    }
+    40%{
+       transform: translateY(-100px);
+    }
+    50%{
+       
+    }
+    60%{
+       
+    }
+    70%{
+       
+    }
+    80%{
+       
+    }
+    90%{
+       
+    }
+    100%{
+        transform: translateY(0);
+    }
+    
+}
+
+.head{
+border-radius: 50%;
+background-color: black;
+border: 10px solid red;
+height: 160px;
+width:140px;
+margin-top: 200px;
+margin-left: 420px;
+/* animation: bounce 10s ease infinite ; */
+transition: transform 0.3s ease 0s;
+}
+.head:hover{
+transform: translateY(-10px);
+background-color: aqua;
+color: yellow;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+}

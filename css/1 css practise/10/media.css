@@ -1,0 +1,15 @@
+.media{
+height: 200px;
+width: 1000px;
+background-color: aquamarine;
+border: 2px solid black;
+
+
+}
+
+@media (width:600px) {
+    .media{
+        width: 200px;
+    }
+    
+}
